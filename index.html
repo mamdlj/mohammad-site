@@ -9,14 +9,18 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Mohammad Taha — Web Developer & Designer">
 <meta property="og:description" content="I build modern, fast and creative websites.">
-<meta property="og:image" content="https://mamdlj.github.io/mohammad-site/assets/images/profile.jpg">
+<meta property="og:image" content="https://mamdlj.github.io/mohammad-site/assets/images/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%230b0b0f'/><text x='50' y='66' font-size='46' font-family='Arial' font-weight='700' text-anchor='middle' fill='%237c5cff'>MT</text></svg>">
 <link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=28">
+<link rel="stylesheet" href="style.css?v=29">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icons/icon-192.png">
 <link rel="canonical" href="https://mamdlj.github.io/mohammad-site/">
 <meta name="robots" content="index, follow">
 <meta property="og:url" content="https://mamdlj.github.io/mohammad-site/">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mohammad Taha","jobTitle":"Web Developer & Designer","url":"https://mamdlj.github.io/mohammad-site/","image":"https://mamdlj.github.io/mohammad-site/assets/images/profile.jpg","sameAs":["https://github.com/mamdlj","https://t.me/P4_Mamdjj","https://www.instagram.com/my_laste"]}</script>
 <noscript><style>.reveal{opacity:1!important;transform:none!important}#lock{display:none!important}#loader{display:none!important}</style></noscript>
 </head>
@@ -47,7 +51,7 @@
     <a href="#projects">Projects</a><a href="#services">Services</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
   </nav>
   <div class="nav-right">
-    <button id="lang" aria-label="Language">فارسی</button>
+    <button id="lang" type="button">فارسی</button>
     <button id="theme" aria-label="Toggle theme">🌙</button>
     <a href="#contact" class="btn btn-sm">Contact Me</a>
     <button id="burger" aria-label="Menu" aria-controls="menu" aria-expanded="false"><span></span><span></span></button>
@@ -56,6 +60,7 @@
 
 <main id="main" tabindex="-1">
 <div class="hero-bg" aria-hidden="true"></div>
+<h1 id="pageh1" class="sr-only" hidden></h1>
 <section id="home" class="hero">
   <div class="hero-text">
     <span class="badge reveal">Web • Design • AI</span>
@@ -191,10 +196,11 @@
   <div class="foot">
     <div class="f-brand"><b>&lt;MT/&gt;</b><p>I build modern, fast and creative websites.</p>
       <div class="f-chips"><a href="https://t.me/P4_Mamdjj" target="_blank" rel="noopener">Telegram</a><a href="https://www.instagram.com/my_laste" target="_blank" rel="noopener">Instagram</a><a href="https://github.com/mamdlj" target="_blank" rel="noopener">GitHub</a></div></div>
-    <nav><h4>Services</h4><a href="#services">Web Development</a><a href="#services">UI Design</a><a href="#services">Landing Page</a><a href="#services">Website Optimization</a></nav>
-    <nav><h4>Site</h4><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+    <nav aria-label="Footer: services"><p class="fh">Services</p><a href="#services">Web Development</a><a href="#services">UI Design</a><a href="#services">Landing Page</a><a href="#services">Website Optimization</a></nav>
+    <nav aria-label="Footer: site"><p class="fh">Site</p><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
   </div>
   <p class="copy">© 2026 Mohammad Taha. All Rights Reserved.</p>
+<a class="chat" href="https://t.me/P4_Mamdjj" target="_blank" rel="noopener">💬 Message me</a>
 </footer>
 <nav class="tabbar" id="tabbar" aria-label="Pages">
   <a href="#home" data-page="home"><i aria-hidden="true">🏠</i><span>Home</span></a>
@@ -202,8 +208,7 @@
   <a href="#services" data-page="services"><i aria-hidden="true">🛠️</i><span>Services</span></a>
   <a href="#contact" data-page="contact"><i aria-hidden="true">✉️</i><span>Contact</span></a>
 </nav>
-<a class="chat" href="https://t.me/P4_Mamdjj" target="_blank" rel="noopener">💬 Message me</a>
 <button id="top" aria-label="Back to top">↑</button>
-<script src="script.js?v=28" defer></script>
+<script src="script.js?v=29" defer></script>
 </body>
 </html>

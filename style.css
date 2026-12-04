@@ -484,3 +484,15 @@ main{min-height:62vh;outline:0}
  [data-theme=light] #menu a:hover{color:#15151c}
  #menu a.active,[data-theme=light] #menu a.active{color:#fff}
 }
+
+/* ---- accessibility & contrast fixes ---- */
+.sr-only{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+[data-theme=light]{--acc2:#0e7490}
+.tags span{color:#b9afff}
+[data-theme=light] .tags span{color:#5a3fe0}
+.btn{background:linear-gradient(135deg,#6a4ae8,#5b3df5)}
+.btn-ghost,[data-theme=light] .btn-ghost{background:transparent}
+.pm-tabs button.on,.skip{background:#6a4ae8;border-color:#6a4ae8}
+.frame .fbar span{color:#a4a8bd}
+.foot .fp,.foot .fh{font-size:.85rem;font-weight:700;margin-bottom:.4rem;letter-spacing:.05em;color:var(--text)}
+[data-theme=light] .pill{color:#fff}

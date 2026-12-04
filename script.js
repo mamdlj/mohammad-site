@@ -143,7 +143,7 @@ function route(first) {
   tabs.forEach(a => { const on = a.dataset.page === page; a.classList.toggle('on', on); on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'); });
   if (target !== PAGES[page][0]) requestAnimationFrame(() => document.getElementById(target).scrollIntoView({ behavior: 'smooth', block: 'start' }));
 }
-addEventListener('hashchange', () => route(false));
+addEventListener('hashchange', () => { route(false); if (typeof setPageH1 === 'function') setPageH1(); });
 route(true);
 $('#top').onclick = () => scrollTo({ top: 0, behavior: 'smooth' });
 
@@ -305,11 +305,19 @@ document.addEventListener('click', e => {
   openProject(+card.dataset.i);
 });
 
+const PAGE_TITLES = { projects: ['Projects', 'پروژه‌ها'], services: ['Services', 'خدمات'], contact: ['Contact', 'تماس'] };
+function setPageH1() {
+  const el = $('#pageh1'), t = PAGE_TITLES[currentPage];
+  el.hidden = !t; el.textContent = t ? t[LANG === 'fa' ? 1 : 0] : '';
+}
+
 /* ====== Apply language ====== */
 function setLang(l) {
   LANG = l; const r = document.documentElement;
   r.lang = l; r.dir = l === 'fa' ? 'rtl' : 'ltr';
   translate(l);
+  $('#lang').setAttribute('aria-label', UI[l].btn + (l === 'fa' ? ' — English' : ' — زبان / Language'));
+  setPageH1();
   gdesc.placeholder = UI[l].ph; document.title = UI[l].title; $('#lang').textContent = UI[l].btn;
   renderModal(); li = 0; ci = 0; del = false; st.textContent = ''; build();
   try { localStorage.setItem('lang', l); } catch (e) {}
