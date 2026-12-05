@@ -28,7 +28,8 @@ const PROJECTS = [
     } },
   { img: 'assets/images/shot-school.jpg', name: 'School MAMD',
     desc: 'Student planner app: weekly timetable, exams with countdown, grades, report cards, homework and calendar — for web, Windows and Android.', tech: ['HTML', 'JavaScript', 'Electron', 'Capacitor'],
-    github: 'https://github.com/mamdlj/School-MAMD', live: 'https://mamdlj.github.io/School-MAMD/',
+    github: 'https://github.com/mamdlj/School-MAMD',
+    cta: 'Contact me for a demo →',
     long: {
       en: ['School MAMD is a smart school companion for students. It keeps the weekly timetable, exams, grades, monthly report cards, homework and a calendar in one place, and shows a live countdown to the end of the school year.',
            'The dashboard shows today\'s classes, the nearest exam and upcoming tasks, while charts track the monthly report-card averages and overall progress. It also includes notifications and reminders, backup and restore, a night mode and a pass/fail overview for the school year.',
