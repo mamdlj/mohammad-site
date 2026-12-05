@@ -26,6 +26,51 @@ const PROJECTS = [
       en: ['Student registration form with guardian consent', 'Tracking code after every submission', 'First-run admin setup and secure sign-in', 'Dashboard: total students and today\'s registrations', 'Student list with record editing', 'One-click CSV export', 'Right-to-left Persian interface on Cloudflare Workers'],
       fa: ['فرم ثبت‌نام دانش‌آموز با تأیید رضایت ولی', 'کد پیگیری بعد از هر ثبت', 'راه‌اندازی اولیه‌ی مدیر و ورود امن', 'داشبورد: کل دانش‌آموزان و ثبت‌های امروز', 'فهرست دانش‌آموزان با امکان ویرایش', 'خروجی CSV با یک کلیک', 'رابط فارسی راست‌به‌چپ روی Cloudflare Workers']
     } },
+  { img: 'assets/images/shot-school.jpg', name: 'School MAMD',
+    desc: 'Student planner app: weekly timetable, exams with countdown, grades, report cards, homework and calendar — for web, Windows and Android.', tech: ['HTML', 'JavaScript', 'Electron', 'Capacitor'],
+    github: 'https://github.com/mamdlj/School-MAMD', live: 'https://mamdlj.github.io/School-MAMD/',
+    long: {
+      en: ['School MAMD is a smart school companion for students. It keeps the weekly timetable, exams, grades, monthly report cards, homework and a calendar in one place, and shows a live countdown to the end of the school year.',
+           'The dashboard shows today\'s classes, the nearest exam and upcoming tasks, while charts track the monthly report-card averages and overall progress. It also includes notifications and reminders, backup and restore, a night mode and a pass/fail overview for the school year.',
+           'The same code is packaged as an installable web app, a Windows desktop app (Electron) and an Android app (Capacitor), with GitHub Actions workflows that build the installers automatically. Data is saved on the device and can sync to a private cloud account through a Cloudflare API.'],
+      fa: ['School MAMD یک همراه هوشمند مدرسه برای دانش‌آموز است. برنامه‌ی هفتگی، امتحان‌ها، نمرات، کارنامه‌ی ماهانه، تکالیف و تقویم را یک‌جا نگه می‌دارد و یک شمارش‌معکوس زنده تا پایان سال تحصیلی نشان می‌دهد.',
+           'داشبورد کلاس‌های امروز، نزدیک‌ترین امتحان و تکالیف پیش‌رو را نشان می‌دهد و نمودارها میانگین کارنامه‌ی ماهانه و پیشرفت کلی را دنبال می‌کنند. اعلان و یادآوری، پشتیبان‌گیری و بازیابی، حالت شب و نمای وضعیت قبولی سال هم دارد.',
+           'همین کد به‌صورت وب‌اپ قابل نصب، برنامه‌ی دسکتاپ ویندوز (Electron) و برنامه‌ی اندروید (Capacitor) بسته‌بندی شده و workflowهای GitHub Actions نصب‌کننده‌ها را خودکار می‌سازند. داده‌ها روی خود دستگاه ذخیره می‌شوند و می‌توانند از طریق یک API روی Cloudflare با حساب ابری خصوصی هم‌گام شوند.']
+    },
+    features: {
+      en: ['Weekly timetable and today\'s classes', 'Exams with live countdown', 'Grades, monthly report cards and charts', 'Homework tracker and calendar', 'Countdown to the end of the school year', 'Windows (Electron) and Android (Capacitor) builds', 'Optional private cloud sync'],
+      fa: ['برنامه‌ی هفتگی و کلاس‌های امروز', 'امتحان‌ها با شمارش‌معکوس زنده', 'نمرات، کارنامه‌ی ماهانه و نمودار', 'پیگیری تکالیف و تقویم', 'شمارش‌معکوس تا پایان سال تحصیلی', 'نسخه‌ی ویندوز (Electron) و اندروید (Capacitor)', 'هم‌گام‌سازی ابری خصوصی (اختیاری)']
+    } },
+  { img: 'assets/images/shot-nexus.jpg', name: 'MAMD NEXUS',
+    desc: 'Persian-first personal command center: study, development, gaming and cloud workspaces in one installable web app.', tech: ['HTML', 'CSS', 'JavaScript', 'PWA'],
+    github: 'https://github.com/mamdlj/MAMD-NEXUS', live: 'https://mamdlj.github.io/MAMD-NEXUS/', preview: 'https://mamdlj.github.io/MAMD-NEXUS/',
+    long: {
+      en: ['MAMD NEXUS is my personal command center: a Persian-first, mobile-friendly workspace that brings study, software development, gaming, cloud projects and creative ideas into one place.',
+           'Inside there is a study center with a 25-minute focus timer and a task tracker, a developer hub, a gaming corner, a cloud workspace, a project manager where I add projects, save links and update their status, and notes that save automatically in the browser. Tasks, notes and projects can be backed up and restored as a JSON file.',
+           'It is built with plain HTML, CSS and JavaScript, with no build tools or frameworks. It installs as a PWA and its app shell works offline through a service worker.'],
+      fa: ['MAMD NEXUS مرکز کنترل شخصی من است: یک فضای کاری فارسی‌محور و سازگار با موبایل که درس، برنامه‌نویسی، گیمینگ، پروژه‌های ابری و ایده‌های خلاقانه را یک‌جا جمع می‌کند.',
+           'داخلش یک مرکز مطالعه با تایمر تمرکز ۲۵ دقیقه‌ای و پیگیری کارها، یک هاب توسعه‌دهنده، گوشه‌ی گیمینگ، فضای کار ابری، مدیریت پروژه‌ها (افزودن پروژه، ذخیره‌ی لینک و به‌روزرسانی وضعیت) و یادداشت‌هایی هست که خودکار در مرورگر ذخیره می‌شوند. کارها، یادداشت‌ها و پروژه‌ها با فایل JSON پشتیبان‌گیری و بازیابی می‌شوند.',
+           'با HTML، CSS و جاوااسکریپت ساده و بدون ابزار ساخت یا فریم‌ورک نوشته شده است. به‌صورت PWA نصب می‌شود و پوسته‌ی برنامه با service worker آفلاین هم کار می‌کند.']
+    },
+    features: {
+      en: ['Persian RTL dashboard with responsive navigation', 'Study center with 25-minute focus timer and tasks', 'Developer hub, gaming corner and cloud workspace', 'Project manager with links and status', 'Auto-saved notes and JSON backup / restore', 'Installable PWA with offline support'],
+      fa: ['داشبورد فارسی راست‌به‌چپ با ناوبری ریسپانسیو', 'مرکز مطالعه با تایمر تمرکز ۲۵ دقیقه‌ای و کارها', 'هاب توسعه‌دهنده، گیمینگ و فضای ابری', 'مدیریت پروژه‌ها با لینک و وضعیت', 'یادداشت‌های خودکار و پشتیبان‌گیری / بازیابی JSON', 'PWA قابل نصب با پشتیبانی آفلاین']
+    } },
+  { img: 'assets/images/project-music.svg', name: 'MAMD Glass Music Player',
+    desc: 'Android music player inspired by Spotify, built with Kotlin, Jetpack Compose and AndroidX Media3.', tech: ['Kotlin', 'Jetpack Compose', 'Media3'],
+    github: 'https://github.com/mamdlj/MAMD-Glass-Music-Player',
+    long: {
+      en: ['MAMD Music Player is an Android music player with a dark, minimal interface and a signature green accent, inspired by Spotify.',
+           'It plays audio files you pick from your phone: play, pause, previous and next, a progress bar with the track time, a library of the selected songs, a now-playing indicator and a like button. There is no online streaming in this version.',
+           'It is written in Kotlin with Jetpack Compose and AndroidX Media3, and a GitHub Actions workflow builds a debug APK that you can download from the Actions tab and install on your phone.'],
+      fa: ['MAMD Music Player یک پخش‌کننده‌ی موسیقی اندروید با رابط تیره و مینیمال و رنگ سبز شاخص است که از Spotify الهام گرفته شده.',
+           'فایل‌های صوتی‌ای را پخش می‌کند که خودتان از گوشی انتخاب می‌کنید: پخش، توقف، آهنگ قبلی و بعدی، نوار پیشرفت با زمان آهنگ، کتابخانه‌ی آهنگ‌های انتخاب‌شده، نشانگر آهنگ در حال پخش و دکمه‌ی پسندیدن. در این نسخه استریم آنلاین وجود ندارد.',
+           'با Kotlin، Jetpack Compose و AndroidX Media3 نوشته شده و یک workflow در GitHub Actions فایل APK دیباگ را می‌سازد که می‌توانید از تب Actions دانلود و روی گوشی نصب کنید.']
+    },
+    features: {
+      en: ['Dark minimal UI with green accent', 'Pick multiple audio files from the phone', 'Play, pause, previous and next', 'Progress bar with track time', 'Library, now-playing indicator and like button', 'APK built automatically with GitHub Actions'],
+      fa: ['رابط تیره و مینیمال با رنگ سبز شاخص', 'انتخاب چند فایل صوتی از گوشی', 'پخش، توقف، قبلی و بعدی', 'نوار پیشرفت با زمان آهنگ', 'کتابخانه، نشانگر آهنگ در حال پخش و دکمه‌ی پسندیدن', 'ساخت خودکار APK با GitHub Actions']
+    } },
   { img: 'assets/images/shot-portfolio.jpg', name: 'Personal Portfolio', status: 'Completed', done: true,
     desc: 'This website — bilingual, responsive, with dark and light themes.', tech: ['HTML', 'CSS', 'JavaScript'],
     github: 'https://github.com/mamdlj/mohammad-site', live: 'https://mamdlj.github.io/mohammad-site/',
@@ -168,6 +213,9 @@ document.addEventListener('mouseover', e => cur.classList.toggle('big', !!e.targ
 /* ====== Language (EN / FA) ====== */
 const FA = {
   'Telegram AI Bot':'ربات هوش مصنوعی تلگرام','Telegram bot that forwards messages to Claude and sends the replies back.':'ربات تلگرامی که پیام‌ها را به Claude می‌فرستد و پاسخ را برمی‌گرداند.','Message on Instagram':'پیام در اینستاگرام','Email':'ایمیل','Send by email':'ارسال با ایمیل',
+  'Student planner app: weekly timetable, exams with countdown, grades, report cards, homework and calendar — for web, Windows and Android.':'اپ برنامه‌ریز دانش‌آموز: برنامه‌ی هفتگی، امتحان با شمارش‌معکوس، نمرات، کارنامه، تکالیف و تقویم — برای وب، ویندوز و اندروید.',
+  'Persian-first personal command center: study, development, gaming and cloud workspaces in one installable web app.':'مرکز کنترل شخصی فارسی‌محور: فضاهای مطالعه، توسعه، گیمینگ و ابری در یک وب‌اپ قابل نصب.',
+  'Android music player inspired by Spotify, built with Kotlin, Jetpack Compose and AndroidX Media3.':'پخش‌کننده‌ی موسیقی اندروید با الهام از Spotify، ساخته‌شده با Kotlin، Jetpack Compose و AndroidX Media3.',
   'Document Registration':'ثبت اسناد','Document registration system — currently in development.':'سامانه‌ی ثبت اسناد — در حال توسعه.','View details →':'مشاهده‌ی جزئیات ←','Completed':'تکمیل شده','Contact me for a demo →':'برای دمو با من صحبت کنید ←','Skip to content':'پرش به محتوا','Home':'خانه','About':'درباره من','Skills':'مهارت‌ها','Projects':'پروژه‌ها','Services':'خدمات','FAQ':'سؤالات متداول','Contact':'تماس','Contact Me':'تماس با من',
   'Web • Design • AI':'وب • طراحی • هوش مصنوعی',"Hello, I'm":'سلام، من','Mohammad Taha':'محمد طاها','Web Developer & Designer':'توسعه‌دهنده و طراح وب',
   'I create modern, responsive and creative websites with clean code and great user experiences.':'وب‌سایت‌های مدرن، ریسپانسیو و خلاقانه می‌سازم؛ با کد تمیز و تجربه‌ی کاربری عالی.',
