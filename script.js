@@ -57,6 +57,21 @@ const PROJECTS = [
       en: ['Persian RTL dashboard with responsive navigation', 'Study center with 25-minute focus timer and tasks', 'Developer hub, gaming corner and cloud workspace', 'Project manager with links and status', 'Auto-saved notes and JSON backup / restore', 'Installable PWA with offline support'],
       fa: ['داشبورد فارسی راست‌به‌چپ با ناوبری ریسپانسیو', 'مرکز مطالعه با تایمر تمرکز ۲۵ دقیقه‌ای و کارها', 'هاب توسعه‌دهنده، گیمینگ و فضای ابری', 'مدیریت پروژه‌ها با لینک و وضعیت', 'یادداشت‌های خودکار و پشتیبان‌گیری / بازیابی JSON', 'PWA قابل نصب با پشتیبانی آفلاین']
     } },
+  { img: 'assets/images/shot-converter.jpg', name: 'Image Converter',
+    desc: 'Free browser tool that converts many images at once to JPG, WebP, PNG or BMP at a target file size.', tech: ['HTML', 'JavaScript', 'Canvas API', 'JSZip'],
+    github: 'https://github.com/mamdlj/Tast', live: 'https://mamdlj.github.io/Tast/', preview: 'https://mamdlj.github.io/Tast/',
+    long: {
+      en: ['Image Converter is a free web tool that converts many images at once. Drop in your photos, choose the output formats and a target file size, and download the results.',
+           'It supports JPG, WebP, PNG and BMP, lets you set a target size for each image in kilobytes or megabytes, and has an option to keep the original dimensions. Images are never cropped — to reach the target size only the quality (or, if needed, the dimensions) is reduced. Everything is converted inside your browser, so your photos stay on your device.',
+           'You can download all results at once as a ZIP file organized by batch. It is a single HTML file written in plain JavaScript using the Canvas API and the JSZip library, with a dark red neon interface in Persian (right-to-left).'],
+      fa: ['مبدل عکس یک ابزار وب رایگان است که چند عکس را هم‌زمان تبدیل می‌کند. عکس‌هایتان را بیندازید، فرمت خروجی و حجم هدف را انتخاب کنید و نتیجه را دانلود کنید.',
+           'از JPG، WebP، PNG و BMP پشتیبانی می‌کند، حجم هدف هر عکس را به کیلوبایت یا مگابایت می‌گیرد و گزینه‌ی حفظ ابعاد اصلی دارد. عکس هرگز برش نمی‌خورد؛ برای رسیدن به حجم هدف فقط کیفیت (و در صورت لزوم ابعاد) کم می‌شود. همه‌چیز داخل مرورگر تبدیل می‌شود، پس عکس‌هایتان روی دستگاه خودتان می‌ماند.',
+           'همه‌ی نتایج را می‌توان یک‌جا به‌صورت فایل ZIP و به تفکیک دسته دانلود کرد. یک فایل HTML است که با جاوااسکریپت ساده، Canvas API و کتابخانه‌ی JSZip نوشته شده و رابط نئونی قرمز تیره‌ی فارسی (راست‌به‌چپ) دارد.']
+    },
+    features: {
+      en: ['Convert multiple images at once', 'JPG, WebP, PNG and BMP output', 'Target file size per image (KB or MB)', 'Keep original dimensions option', 'Never crops the image', 'Download all as a ZIP, grouped by batch', 'Runs entirely in the browser'],
+      fa: ['تبدیل هم‌زمان چند عکس', 'خروجی JPG، WebP، PNG و BMP', 'حجم هدف هر عکس (کیلوبایت یا مگابایت)', 'گزینه‌ی حفظ ابعاد اصلی', 'عکس هرگز برش نمی‌خورد', 'دانلود همه با ZIP و به تفکیک دسته', 'اجرا کاملاً داخل مرورگر']
+    } },
   { img: 'assets/images/project-music.svg', name: 'MAMD Glass Music Player',
     desc: 'Android music player inspired by Spotify, built with Kotlin, Jetpack Compose and AndroidX Media3.', tech: ['Kotlin', 'Jetpack Compose', 'Media3'],
     github: 'https://github.com/mamdlj/MAMD-Glass-Music-Player',
@@ -217,6 +232,7 @@ const FA = {
   'Student planner app: weekly timetable, exams with countdown, grades, report cards, homework and calendar — for web, Windows and Android.':'اپ برنامه‌ریز دانش‌آموز: برنامه‌ی هفتگی، امتحان با شمارش‌معکوس، نمرات، کارنامه، تکالیف و تقویم — برای وب، ویندوز و اندروید.',
   'Persian-first personal command center: study, development, gaming and cloud workspaces in one installable web app.':'مرکز کنترل شخصی فارسی‌محور: فضاهای مطالعه، توسعه، گیمینگ و ابری در یک وب‌اپ قابل نصب.',
   'Android music player inspired by Spotify, built with Kotlin, Jetpack Compose and AndroidX Media3.':'پخش‌کننده‌ی موسیقی اندروید با الهام از Spotify، ساخته‌شده با Kotlin، Jetpack Compose و AndroidX Media3.',
+  'Image Converter':'مبدل عکس','Free browser tool that converts many images at once to JPG, WebP, PNG or BMP at a target file size.':'ابزار رایگان مرورگر که چند عکس را هم‌زمان به JPG، WebP، PNG یا BMP و با حجم هدف تبدیل می‌کند.',
   'Document Registration':'ثبت اسناد','Document registration system — currently in development.':'سامانه‌ی ثبت اسناد — در حال توسعه.','View details →':'مشاهده‌ی جزئیات ←','Completed':'تکمیل شده','Contact me for a demo →':'برای دمو با من صحبت کنید ←','Skip to content':'پرش به محتوا','Home':'خانه','About':'درباره من','Skills':'مهارت‌ها','Projects':'پروژه‌ها','Services':'خدمات','FAQ':'سؤالات متداول','Contact':'تماس','Contact Me':'تماس با من',
   'Web • Design • AI':'وب • طراحی • هوش مصنوعی',"Hello, I'm":'سلام، من','Mohammad Taha':'محمد طاها','Web Developer & Designer':'توسعه‌دهنده و طراح وب',
   'I create modern, responsive and creative websites with clean code and great user experiences.':'وب‌سایت‌های مدرن، ریسپانسیو و خلاقانه می‌سازم؛ با کد تمیز و تجربه‌ی کاربری عالی.',
