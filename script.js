@@ -148,7 +148,7 @@ $('#skillGrid').innerHTML = SKILLS.map(([i, n, p]) =>
 
 $('#projectGrid').innerHTML = PROJECTS.map((p, i) => `
   <article class="card proj reveal" data-i="${i}">
-    <div class="thumb"><img src="${p.img}" alt="${p.name}" loading="lazy">${p.status ? `<span class="status${p.done ? ' done' : ''}">${p.status}</span>` : ''}</div>
+    <div class="thumb"><img src="${p.img}?v=34" alt="${p.name}" loading="lazy">${p.status ? `<span class="status${p.done ? ' done' : ''}">${p.status}</span>` : ''}</div>
     <div class="body"><h3>${p.name}</h3><p>${p.desc}</p>
       <div class="tags">${p.tech.map(t => `<span>${t}</span>`).join('')}</div>
       <button class="detail" type="button" data-i="${i}">View details →</button>
@@ -338,7 +338,7 @@ function renderModal() {
   const host = (p.live || p.preview || '').replace(/^https?:\/\//, '');
   const view = tabLive && p.preview
     ? `<iframe src="${esc(p.preview)}" title="${esc(p.name)}" loading="lazy" sandbox="allow-scripts allow-same-origin allow-forms" referrerpolicy="no-referrer"></iframe>`
-    : `<img src="${esc(p.img)}" alt="${esc(p.name)}">`;
+    : `<img src="${esc(p.img)}?v=34" alt="${esc(p.name)}">`;
   dlg.innerHTML = `
     <div class="pm-head"><h3 id="pm-title">${esc(t)}</h3>${p.status ? `<span class="status pm-status${p.done ? ' done' : ''}">${LANG === 'fa' ? (FA[p.status] || p.status) : p.status}</span>` : ''}
       <button class="pm-x" type="button" aria-label="${u.close}">×</button></div>
